@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Test & coverage outputs
+playwright-report/
+test-results/
+coverage/
+
+# Environment & OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db
